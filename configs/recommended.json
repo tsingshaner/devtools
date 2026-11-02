@@ -124,7 +124,7 @@
       },
       "nursery": {
         "noRestrictedDependencies": "error",
-        "noUnusedClasses": "warn",
+        "noUnusedClasses": "off",
         "useTailwindShorthandClasses": "error",
         "useTailwindSortedClasses": "error",
         "useTailwindStaticClassStrings": "error"
@@ -240,5 +240,10 @@
     "clientKind": "git",
     "enabled": true,
     "useIgnoreFile": true
+  },
+  "yaml": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
   }
 }

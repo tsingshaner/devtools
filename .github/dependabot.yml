@@ -7,6 +7,11 @@ updates:
     commit-message:
       prefix: 'build'
       include: scope
+    groups:
+      dependencies:
+        patterns: ['*']
+        update-types: ['major', 'minor', 'patch']
+
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
@@ -14,3 +19,7 @@ updates:
     commit-message:
       prefix: 'build'
       include: scope
+    groups:
+      dependencies:
+        patterns: ['*']
+        update-types: ['major', 'minor', 'patch']

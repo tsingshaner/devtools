@@ -20,7 +20,7 @@ Requires Node.js 22 or newer and pnpm 11 or newer.
 
 ```json
 {
-  "extends": ["@qingshaner/devtools/biome"]
+  "extends": ["@qingshaner/devtools/configs/recommended"]
 }
 ```
 
@@ -35,7 +35,7 @@ import:
 
 ```json
 {
-  "extends": "@qingshaner/devtools/config/tsconfig.base.json"
+  "extends": "@qingshaner/devtools/tsconfig/base"
 }
 ```
 

@@ -5,8 +5,9 @@ export default defineConfig({
     '@': 'src'
   },
   dts: {
-    cjsReexport: true,
-    oxc: true
+    oxc: {
+      stripInternal: true
+    }
   },
   entry: 'src/index.ts',
   format: ['cjs', 'esm'],
